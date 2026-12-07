@@ -1,6 +1,5 @@
-// Número do WhatsApp ainda a confirmar com a escola.
-// Quando tiver, preencha no formato internacional, só dígitos (ex.: "5511900000000").
-const WHATSAPP_NUMERO = "";
+// WhatsApp da escola: (11) 4591-2117, o número que aparece com o ícone do WhatsApp nos posts deles.
+const WHATSAPP_NUMERO = "551145912117";
 const WHATSAPP_MENSAGEM = "Olá! Vi o site da Banaba e quero agendar uma aula experimental grátis.";
 
 document.querySelectorAll("[data-whatsapp]").forEach((link) => {
