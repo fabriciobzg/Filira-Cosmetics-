@@ -185,7 +185,7 @@ address { font-style: normal; font-size: 1.1rem; margin-bottom: .8rem; }
   .section { padding: 4.5rem 2rem; }
   .about, .location { grid-template-columns: 1fr 1fr; align-items: center; }
   .photo-about { min-height: 420px; }
-  .courses { grid-template-columns: repeat(4, 1fr); }
+  .courses { grid-template-columns: repeat(3, 1fr); }
   .float-cta { display: none; }
   .footer { padding-bottom: 2rem; }
 }
