@@ -53,7 +53,7 @@
     const src = ac.createBufferSource();
     const gain = ac.createGain();
     src.buffer = buf;
-    gain.gain.value = 0.35;
+    gain.gain.value = 0.12;
     src.connect(gain).connect(ac.destination);
     src.start(ac.currentTime + when);
   };
@@ -79,33 +79,24 @@
     setTimeout(() => l.classList.remove("on"), 700);
   };
 
-  const pluck = (i, freq = open[i], when = 0) => {
-    setTimeout(() => { vibrate(i); flyNote(i % 2 === 0); }, when * 1000);
-    try { pluckSound(freq, when); } catch (e) {}
+  const pluck = (i, freq = open[i], when = 0, sound = true) => {
+    setTimeout(() => { vibrate(i); if (sound) flyNote(i % 2 === 0); }, when * 1000);
+    if (sound) { try { pluckSound(freq, when); } catch (e) {} }
   };
 
-  // Toque ou passar o dedo/mouse por cima das cordas
-  let last = -1;
-  const handle = (e) => {
+  // Som só quando a pessoa aperta uma corda. Passar o mouse por cima só faz a corda tremer, sem som.
+  const stringOf = (e) => {
     const t = e.target.closest ? e.target.closest(".string-hit") : null;
-    if (!t) return;
-    const i = Number(t.dataset.i);
-    if (i === last && e.type !== "pointerdown") return;
-    last = i;
-    pluck(i);
+    return t ? Number(t.dataset.i) : -1;
   };
-  group.addEventListener("pointerdown", handle);
-  group.addEventListener("pointerover", (e) => { if (e.pointerType === "mouse" || e.buttons) handle(e); });
-  group.addEventListener("pointerleave", () => { last = -1; });
-  // No celular, arrastar o dedo pelas cordas
-  guitar.addEventListener("touchmove", (e) => {
-    const p = e.touches[0];
-    const el = document.elementFromPoint(p.clientX, p.clientY);
-    if (el && el.classList && el.classList.contains("string-hit")) {
-      e.preventDefault();
-      handle({ target: el, type: "touchmove" });
-    }
-  }, { passive: false });
+  group.addEventListener("pointerdown", (e) => {
+    const i = stringOf(e);
+    if (i >= 0) pluck(i);
+  });
+  group.addEventListener("pointerover", (e) => {
+    const i = stringOf(e);
+    if (i >= 0 && e.pointerType === "mouse") pluck(i, open[i], 0, false);
+  });
 
   document.getElementById("strum").addEventListener("click", () => {
     chordG.forEach((f, i) => pluck(i, f, i * 0.045));
