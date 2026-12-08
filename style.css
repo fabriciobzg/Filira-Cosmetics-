@@ -111,10 +111,12 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--black); outline
 
 /* Avaliações */
 .reviews { padding: 64px var(--edge); background: var(--yellow); }
-.quotes { display: grid; gap: 16px; margin-top: 28px; }
-blockquote { margin: 0; padding: 20px; background: var(--cream); border: 2px solid var(--black); border-radius: 16px; }
-blockquote p { margin: 0 0 8px; }
-blockquote footer { font-size: 14px; font-weight: 600; color: var(--ink-2); }
+.rates { display: grid; gap: 16px; margin-top: 28px; }
+.rate { display: grid; gap: 4px; padding: 24px; background: var(--cream); border: 2px solid var(--black); border-radius: 16px; text-decoration: none; transition: transform 160ms var(--ease); }
+.rate:hover { transform: translateY(-2px); }
+.rate-num { font: 900 clamp(48px, 8vw, 64px)/1 var(--display); font-variation-settings: "SOFT" 100, "WONK" 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.rate-txt { color: var(--ink-2); }
+.rate-link { margin-top: 12px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 
 /* Onde fica */
 .where { padding: 64px var(--edge); display: grid; gap: 40px; }
@@ -122,6 +124,11 @@ blockquote footer { font-size: 14px; font-weight: 600; color: var(--ink-2); }
 .pic-c img { aspect-ratio: 16 / 10; object-fit: cover; }
 address { margin: 16px 0 8px; font-style: normal; font-size: 20px; font-weight: 600; }
 .where-hint { margin: 0 0 24px; color: var(--ink-2); }
+.contacts { display: grid; gap: 12px; margin: 0 0 28px; padding: 20px 0 0; border-top: 2px solid var(--black); }
+.contacts div { display: grid; gap: 0; }
+.contacts dt { font-size: 14px; color: var(--ink-2); }
+.contacts dd { margin: 0; font-weight: 700; font-size: 18px; overflow-wrap: anywhere; }
+.contacts a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--yellow); }
 
 .footer { padding: 40px var(--edge); background: var(--black); color: #c9bda6; font-size: 14px; }
 .footer p { margin: 0 0 4px; }
@@ -144,7 +151,8 @@ address { margin: 16px 0 8px; font-style: normal; font-size: 20px; font-weight: 
   .trial .btn { justify-self: start; }
   .school { grid-template-columns: 1.4fr 1fr; gap: 64px; padding: 96px var(--edge); }
   .reviews { padding: 96px var(--edge); }
-  .quotes { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .rates { grid-template-columns: repeat(2, minmax(0, 360px)); gap: 24px; }
+  .contacts { grid-template-columns: 1fr 1fr; gap: 16px 24px; }
   .where { grid-template-columns: 1.2fr 1fr; align-items: center; gap: 64px; padding: 96px var(--edge); }
 }
 
