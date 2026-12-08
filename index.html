@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Banaba Instituto de Música e Tecnologia · Itupeva-SP (prévia)</title>
-  <meta name="claude:search" content="Prévia de site de uma página para uma escola de música e desenho em Itupeva-SP. Mostra as aulas, a aula experimental pelo WhatsApp, a nota no Google e o endereço, com fotos reais das aulas e da fachada. Visual creme, preto e amarelo, com títulos em serifa. Site institucional de escola de música, landing page.">
+  <meta name="claude:search" content="Prévia de site de uma página para uma escola de música e desenho em Itupeva-SP. No topo, um violão desenhado que toca quando a pessoa encosta nas cordas, sobre um fundo amarelo forte. Mostra as aulas, a aula experimental pelo WhatsApp, a nota no Google e o endereço, com fotos reais. Site institucional de escola de música, landing page.">
   <meta name="description" content="Aulas de violão, guitarra, canto, teclado, piano e desenho na Av. Guanabara, em Itupeva-SP. Para crianças, adolescentes e adultos, desde 2013.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,100,1&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,96 +17,153 @@
 
   <header class="topbar">
     <a href="#inicio" class="wordmark">Banaba</a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
-    <nav id="menu" class="menu">
+    <nav class="menu" aria-label="Seções">
       <a href="#aulas">Aulas</a>
       <a href="#escola">A escola</a>
       <a href="#onde">Onde fica</a>
-      <a href="https://wa.me/551145912117?text=Ol%C3%A1%2C%20quero%20marcar%20uma%20aula%20experimental%20na%20Banaba" class="menu-cta" target="_blank" rel="noopener">Aula experimental</a>
     </nav>
+    <a class="top-cta" href="https://wa.me/551145912117?text=Ol%C3%A1%2C%20quero%20marcar%20uma%20aula%20experimental%20na%20Banaba" target="_blank" rel="noopener">Aula grátis</a>
   </header>
 
   <main>
     <section id="inicio" class="hero">
       <div class="hero-text">
-        <h1>Aulas de música e desenho na Av. Guanabara</h1>
-        <p class="hero-sub">Violão, guitarra, canto, teclado, piano e desenho. Para crianças, adolescentes e adultos, em Itupeva desde 2013.</p>
+        <p class="kicker">Itupeva · desde 2013</p>
+        <h1>Banaba</h1>
+        <p class="hero-sub">Escola de música e desenho na Av. Guanabara. Violão, guitarra, canto, teclado, piano e desenho, para crianças, adolescentes e adultos.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://wa.me/551145912117?text=Ol%C3%A1%2C%20quero%20marcar%20uma%20aula%20experimental%20na%20Banaba" target="_blank" rel="noopener">Marcar aula experimental</a>
+          <a class="btn btn-dark" href="https://wa.me/551145912117?text=Ol%C3%A1%2C%20quero%20marcar%20uma%20aula%20experimental%20na%20Banaba" target="_blank" rel="noopener">Marcar aula experimental</a>
           <a class="link" href="https://www.google.com/maps/search/?api=1&query=Av.+Guanabara,+336,+Jardim+S%C3%A3o+Vicente,+Itupeva-SP,+13295-090" target="_blank" rel="noopener">Como chegar</a>
         </div>
       </div>
-      <figure class="hero-photo">
-        <img src="img/aula-piano.webp" width="668" height="1000" alt="Aluno tocando piano ao lado do Prof. Cristian, numa sala de parede amarela" fetchpriority="high">
-        <figcaption>Aula de piano com o Prof. Cristian</figcaption>
-      </figure>
+
+      <div class="guitar-wrap">
+        <div class="guitar" id="guitar">
+          <svg viewBox="0 0 400 860" role="img" aria-labelledby="gtitle">
+            <title id="gtitle">Violão desenhado. Toque nas cordas para ouvir</title>
+            <defs>
+              <radialGradient id="wood" gradientUnits="userSpaceOnUse" cx="160" cy="470" r="380">
+                <stop offset="0" stop-color="#f6b25a"/>
+                <stop offset=".55" stop-color="#d9782b"/>
+                <stop offset="1" stop-color="#9a4517"/>
+              </radialGradient>
+              <linearGradient id="neck" x1="0" x2="1">
+                <stop offset="0" stop-color="#3a2216"/>
+                <stop offset=".5" stop-color="#5a3624"/>
+                <stop offset="1" stop-color="#3a2216"/>
+              </linearGradient>
+            </defs>
+            <!-- sombra no chão -->
+            <ellipse cx="214" cy="842" rx="150" ry="14" fill="#1b1712" opacity=".18"/>
+            <!-- borda do corpo -->
+            <ellipse cx="200" cy="640" rx="168" ry="158" fill="#2a1a10"/>
+            <ellipse cx="200" cy="450" rx="128" ry="128" fill="#2a1a10"/>
+            <!-- corpo -->
+            <ellipse cx="200" cy="640" rx="160" ry="150" fill="url(#wood)"/>
+            <ellipse cx="200" cy="450" rx="120" ry="120" fill="url(#wood)"/>
+            <!-- brilho -->
+            <ellipse cx="120" cy="660" rx="30" ry="90" fill="#fff" opacity=".14" transform="rotate(-10 120 660)"/>
+            <!-- boca e roseta -->
+            <circle cx="200" cy="452" r="62" fill="none" stroke="#2a1a10" stroke-width="5"/>
+            <circle cx="200" cy="452" r="56" fill="none" stroke="#f2c230" stroke-width="3"/>
+            <circle cx="200" cy="452" r="50" fill="#1b0f08"/>
+            <!-- braço -->
+            <rect x="178" y="70" width="44" height="360" rx="4" fill="url(#neck)"/>
+            <g stroke="#c9b48a" stroke-width="2">
+              <line x1="178" x2="222" y1="110" y2="110"/><line x1="178" x2="222" y1="150" y2="150"/>
+              <line x1="178" x2="222" y1="188" y2="188"/><line x1="178" x2="222" y1="224" y2="224"/>
+              <line x1="178" x2="222" y1="258" y2="258"/><line x1="178" x2="222" y1="290" y2="290"/>
+              <line x1="178" x2="222" y1="320" y2="320"/><line x1="178" x2="222" y1="348" y2="348"/>
+              <line x1="178" x2="222" y1="374" y2="374"/>
+            </g>
+            <g fill="#f2ead8"><circle cx="200" cy="205" r="4"/><circle cx="200" cy="273" r="4"/><circle cx="200" cy="334" r="4"/></g>
+            <!-- mão do violão -->
+            <path d="M168 76 L162 8 Q200 -6 238 8 L232 76 Z" fill="#2a1a10"/>
+            <g fill="#e9d9b5">
+              <circle cx="152" cy="26" r="9"/><circle cx="150" cy="46" r="9"/><circle cx="152" cy="66" r="9"/>
+              <circle cx="248" cy="26" r="9"/><circle cx="250" cy="46" r="9"/><circle cx="248" cy="66" r="9"/>
+            </g>
+            <rect x="176" y="68" width="48" height="6" fill="#f2ead8"/>
+            <!-- cavalete -->
+            <rect x="148" y="650" width="104" height="22" rx="6" fill="#2a1a10"/>
+            <rect x="164" y="652" width="72" height="5" fill="#f2ead8"/>
+            <!-- cordas (desenho + área de toque) -->
+            <g id="strings"></g>
+          </svg>
+          <div class="notes" id="notes" aria-hidden="true"></div>
+        </div>
+        <button class="strum" id="strum" type="button">Tocar um acorde</button>
+        <p class="hint">ou passe o dedo nas cordas</p>
+      </div>
     </section>
 
-    <section id="aulas" class="classes">
-      <div class="classes-list">
-        <h2>Aulas</h2>
-        <ul>
-          <li>Violão</li>
-          <li>Guitarra</li>
-          <li>Canto</li>
-          <li>Teclado e piano</li>
-          <li>Desenho</li>
-        </ul>
-        <p class="note">Turmas para crianças, adolescentes e adultos</p>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Violão</span><span>Guitarra</span><span>Canto</span><span>Teclado</span><span>Piano</span><span>Desenho</span>
+        <span>Violão</span><span>Guitarra</span><span>Canto</span><span>Teclado</span><span>Piano</span><span>Desenho</span>
       </div>
-      <figure class="classes-photo">
-        <img src="img/aula-desenho.webp" width="962" height="859" alt="Alunos desenhando numa sala da Banaba">
-        <figcaption>Turma de desenho</figcaption>
-      </figure>
+    </div>
+
+    <section id="aulas" class="classes">
+      <div class="classes-head">
+        <h2>As aulas</h2>
+        <p>Turmas para crianças, adolescentes e adultos. A primeira aula é experimental e não custa nada.</p>
+      </div>
+      <ul class="class-list">
+        <li>Violão</li>
+        <li>Guitarra</li>
+        <li>Canto</li>
+        <li>Teclado e piano</li>
+        <li>Desenho</li>
+      </ul>
+      <div class="pics">
+        <figure class="pic pic-a">
+          <img src="img/aula-piano.webp" width="668" height="1000" alt="Aluno tocando piano ao lado do Prof. Cristian, numa sala de parede amarela">
+          <figcaption>Piano com o Prof. Cristian</figcaption>
+        </figure>
+        <figure class="pic pic-b">
+          <img src="img/aula-desenho.webp" width="962" height="859" alt="Alunos desenhando numa sala da Banaba">
+          <figcaption>Turma de desenho</figcaption>
+        </figure>
+      </div>
     </section>
 
     <section class="trial">
-      <div class="trial-inner">
-        <h2>A primeira aula é experimental e não custa nada</h2>
-        <p>Manda uma mensagem no WhatsApp e a gente combina o horário. Se preferir, liga no <a href="tel:+551145912117">(11) 4591-2117</a>.</p>
-        <a class="btn btn-primary" href="https://wa.me/551145912117?text=Ol%C3%A1%2C%20quero%20marcar%20uma%20aula%20experimental%20na%20Banaba" target="_blank" rel="noopener">Chamar no WhatsApp</a>
-      </div>
+      <h2>Vem fazer uma aula de graça</h2>
+      <p>Manda uma mensagem no WhatsApp e a gente combina o horário. Telefone: (11) 4591-2117</p>
+      <a class="btn btn-light" href="https://wa.me/551145912117?text=Ol%C3%A1%2C%20quero%20marcar%20uma%20aula%20experimental%20na%20Banaba" target="_blank" rel="noopener">Chamar no WhatsApp</a>
     </section>
 
     <section id="escola" class="school">
-      <h2>A escola</h2>
       <div class="school-text">
+        <h2>A escola</h2>
         <p class="school-lead">A Banaba foi aberta em 2013 pelos músicos Maurilio Pravatti Junior e Marcos Salles Lopes. As aulas são práticas, e quem estuda aqui sobe ao palco nas apresentações em Jundiaí.</p>
         <p>Na mesma casa tem loja de instrumentos, estúdio para ensaio e músicos para tocar em eventos.</p>
+      </div>
+      <div class="score">
+        <span class="score-num">4,9</span>
+        <span class="score-txt">de média no Google, em 95 avaliações</span>
       </div>
     </section>
 
     <section class="reviews">
-      <div class="reviews-head">
-        <h2>O que dizem no Google</h2>
-        <p class="score"><span class="num">4,9</span> de média, em 95 avaliações</p>
-      </div>
+      <h2>O que dizem no Google</h2>
       <div class="quotes">
-        <blockquote>
-          <p>[PREENCHER: texto da avaliação]</p>
-          <footer>[PREENCHER: nome]</footer>
-        </blockquote>
-        <blockquote>
-          <p>[PREENCHER: texto da avaliação]</p>
-          <footer>[PREENCHER: nome]</footer>
-        </blockquote>
-        <blockquote>
-          <p>[PREENCHER: texto da avaliação]</p>
-          <footer>[PREENCHER: nome]</footer>
-        </blockquote>
+        <blockquote><p>[PREENCHER: texto da avaliação]</p><footer>[PREENCHER: nome]</footer></blockquote>
+        <blockquote><p>[PREENCHER: texto da avaliação]</p><footer>[PREENCHER: nome]</footer></blockquote>
+        <blockquote><p>[PREENCHER: texto da avaliação]</p><footer>[PREENCHER: nome]</footer></blockquote>
       </div>
     </section>
 
     <section id="onde" class="where">
-      <img class="where-photo" src="img/fachada.webp" width="899" height="557" alt="Fachada da Banaba, com a placa preta e a grade amarela, na Av. Guanabara, 336">
+      <figure class="pic pic-c">
+        <img src="img/fachada.webp" width="899" height="557" alt="Fachada da Banaba, com a placa preta e a grade amarela, na Av. Guanabara, 336">
+      </figure>
       <div class="where-info">
         <h2>Onde fica</h2>
         <address>Av. Guanabara, 336, Jardim São Vicente<br>Itupeva-SP, 13295-090</address>
-        <p class="where-hint">É a casa da grade amarela</p>
-        <div class="actions">
-          <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=Av.+Guanabara,+336,+Jardim+S%C3%A3o+Vicente,+Itupeva-SP,+13295-090" target="_blank" rel="noopener">Abrir no Google Maps</a>
-          <a class="link" href="tel:+551145912117">(11) 4591-2117</a>
-        </div>
+        <p class="where-hint">É a casa da grade amarela. Telefone: (11) 4591-2117</p>
+        <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=Av.+Guanabara,+336,+Jardim+S%C3%A3o+Vicente,+Itupeva-SP,+13295-090" target="_blank" rel="noopener">Abrir no Google Maps</a>
       </div>
     </section>
   </main>
