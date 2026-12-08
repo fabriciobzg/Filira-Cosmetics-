@@ -6,6 +6,7 @@
   LAYOUT: topo amarelo inteiro, faixa preta correndo, fotos tortas como recortes, bandas cheias até o rodapé
 */
 :root {
+  color-scheme: only light;
   --yellow: #f5b800;
   --yellow-2: #ffd34d;
   --black: #17130f;
@@ -30,7 +31,7 @@ h2 { font-size: clamp(36px, 6vw, 56px); font-weight: 800; line-height: 1.02; let
 .preview-flag { margin: 0; padding: 6px var(--edge); background: var(--black); color: #c9bda6; font-size: 13px; text-align: center; }
 
 /* Topo */
-.topbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 24px; height: 64px; padding: 0 var(--edge); background: var(--yellow); border-bottom: 2px solid var(--black); }
+.topbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 24px; height: 64px; padding: 0 var(--edge); background: var(--yellow); }
 .wordmark { font: 900 30px/1 var(--display); font-variation-settings: "SOFT" 100, "WONK" 1; text-decoration: none; }
 .menu { display: none; gap: 24px; margin-left: auto; }
 .menu a { font-weight: 600; text-decoration: none; }
@@ -49,13 +50,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--black); outline
 
 /* Hero */
 .hero { position: relative; display: grid; gap: 8px; padding: 32px var(--edge) 40px; background: var(--yellow); overflow: hidden; }
-.hero::before { content: ""; position: absolute; width: 720px; height: 720px; right: -260px; top: 40px; border-radius: 50%; background: var(--yellow-2); }
 .hero > * { position: relative; }
 .kicker { margin: 0 0 4px; font-weight: 700; }
 .hero h1 { font-size: clamp(88px, 24vw, 200px); font-weight: 900; line-height: .9; letter-spacing: -0.04em; }
 .hero-sub { margin: 16px 0 24px; font-size: 19px; max-width: 30rem; }
 
 .guitar-wrap { display: grid; justify-items: center; margin-top: 8px; }
+.guitar::before { content: ""; position: absolute; z-index: -1; left: 50%; top: 52%; width: 112%; aspect-ratio: 1; border-radius: 50%; background: var(--yellow-2); transform: translate(-50%, -50%); }
 .guitar { position: relative; width: min(78vw, 360px); transform: rotate(-16deg); }
 .guitar svg { display: block; width: 100%; height: auto; overflow: visible; }
 .string-line { stroke: #f5f0e4; stroke-linecap: round; transform-box: fill-box; transform-origin: center; }
@@ -70,7 +71,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--black); outline
 @keyframes rise { from { opacity: 0; transform: translate(0, 0) scale(.6); } 15% { opacity: 1; } to { opacity: 0; transform: translate(var(--dx), -220px) rotate(var(--rot)) scale(1.1); } }
 .strum { margin-top: 20px; min-height: 48px; padding: 0 22px; border: 2px solid var(--black); border-radius: 999px; background: var(--cream); color: var(--black); font: 700 16px var(--text); cursor: pointer; transition: background-color 160ms var(--ease); }
 .strum:hover { background: #fff; }
-.hint { margin: 8px 0 0; font-size: 14px; color: var(--ink-2); }
+.hint { margin: 10px 0 0; font-size: 16px; font-weight: 600; color: var(--ink); }
 
 /* Faixa que corre */
 .marquee { overflow: hidden; background: var(--black); color: var(--yellow); border-block: 2px solid var(--black); }
@@ -139,7 +140,7 @@ address { margin: 16px 0 8px; font-style: normal; font-size: 20px; font-weight: 
   .menu { display: flex; }
   .top-cta { margin-left: 8px; }
   .hero { grid-template-columns: 1.1fr .9fr; align-items: center; padding: 48px var(--edge) 64px; min-height: 640px; }
-  .hero::before { right: -120px; top: -40px; width: 820px; height: 820px; }
+  .guitar::before { width: 150%; }
   .guitar { width: 290px; }
   .classes { grid-template-columns: 1fr 1fr; gap: 48px 64px; padding: 96px var(--edge); align-items: start; }
   .classes-head { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: end; }
